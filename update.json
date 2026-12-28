@@ -1,0 +1,8 @@
+{
+  "version": "1.6.0",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.6.0/OpenStore-1.6.0.exe",
+  "size": 8804648,
+  "sha256": "cf0e5a12a08b208d9061bc9cb6e2c3cdb8a911fda04372993ad370b0992da3f5",
+  "notes": "源码迁入私有仓，程序只从公开发布仓检查更新",
+  "published": "2026-12-29"
+}
