@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.6.0/OpenStore-1.6.0.exe",
-  "size": 8804648,
-  "sha256": "cf0e5a12a08b208d9061bc9cb6e2c3cdb8a911fda04372993ad370b0992da3f5",
-  "notes": "源码迁入私有仓，程序只从公开发布仓检查更新",
+  "version": "1.7.5",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.7.5/OpenStore-1.7.5.exe",
+  "size": 8373784,
+  "sha256": "5813d5302f69f333417b2f3564593edaea28083adedd0d45d6bbaf61b0cd7c99",
+  "notes": "播放器频谱全新设计：真彩电平表、立体方块、经典柱状、瀑布残影，点频谱切换并记忆",
   "published": "2026-12-29"
 }
