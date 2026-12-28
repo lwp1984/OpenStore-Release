@@ -1,8 +1,8 @@
 {
-  "version": "1.7.5",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.7.5/OpenStore-1.7.5.exe",
-  "size": 8373784,
-  "sha256": "5813d5302f69f333417b2f3564593edaea28083adedd0d45d6bbaf61b0cd7c99",
-  "notes": "播放器频谱全新设计：真彩电平表、立体方块、经典柱状、瀑布残影，点频谱切换并记忆",
+  "version": "1.8.4",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.8.4/OpenStore-1.8.4.exe",
+  "size": 13772304,
+  "sha256": "06b1ce34bc50e80b1c41083bbf71ecae0747fd91e1631becad1dca8d8e365f76",
+  "notes": "安装包清理改为按保留期限（1/7/15/30 天，整月跟当月天数）；下载目录可改到其它盘并换用资源管理器样式的选择窗口；清理无用代码，修掉本机软件无图标时控制台刷 404 的问题",
   "published": "2026-12-29"
 }
