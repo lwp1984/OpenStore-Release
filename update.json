@@ -1,8 +1,8 @@
 {
-  "version": "1.8.5",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.8.5/OpenStore-1.8.5.exe",
-  "size": 13770631,
-  "sha256": "b496a2e6d1a12ec779610dfdf5e7d07e118ed3d690213625d043d069c4be6f8c",
-  "notes": "1.8.5：搜索改版——回车后先显示商店内结果、下方分区接 GitHub 在线结果；在线结果不再撑大目录款数；在线搜索优先匹配仓库名与描述，过滤超长描述的大杂烩仓库",
+  "version": "1.9.0",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.0/OpenStore-1.9.0.exe",
+  "size": 9113523,
+  "sha256": "cf587520b0b1b16496a7cd89cb6e6072542af441b9745980e8eed8be020a9930",
+  "notes": "1.9.0：新增落雪风格自定义音源（导入 js 音源、在线更新音源、跨平台解析 320k）；安装包体积由 13.1MB 降至 8.7MB（清理无用素材与打包依赖）",
   "published": "2026-12-29"
 }
