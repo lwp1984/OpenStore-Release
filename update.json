@@ -1,8 +1,8 @@
 {
-  "version": "1.9.5",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.5/OpenStore-1.9.5.exe",
-  "size": 8406755,
-  "sha256": "3665ebcd7cdb0c52b5b99c237fc07e9d662777aaca0a6d41b7c75e91641199f8",
-  "notes": "码率标签改为如实显示；修复 320k 高音质通道",
+  "version": "1.9.6",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.6/OpenStore-1.9.6.exe",
+  "size": 8405770,
+  "sha256": "c70fab95d8e61c56bbdea36ca6e6ce8a0d3af020e766739b9c7e2e46a60a9d6d",
+  "notes": "音乐播放器只保留高音质通道：删掉标 128、实测只有 84-129kbps 的兜底音源；码率标签按真实值显示；自定义落雪音源提前解析下一首，切歌更快；无可用音源时明确提示而不是空响",
   "published": "2026-12-30"
 }
