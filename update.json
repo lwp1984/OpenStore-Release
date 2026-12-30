@@ -1,8 +1,8 @@
 {
-  "version": "1.9.2",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.2/OpenStore-1.9.2.exe",
-  "size": 8742140,
-  "sha256": "f02a492757ce14437f7483f03a3338b048b6f23b37bca25abb0a1011b63c5e04",
-  "notes": "1.9.2：软件卡片新增卖点角标（首发给鸽子下载：免转存 / 边下边播 / 多账号），简介改成更直白的说法",
+  "version": "1.9.3",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.3/OpenStore-1.9.3.exe",
+  "size": 8742639,
+  "sha256": "5c50286c08b87d504223483f547b70dba8cfc95ac5e6cac34b28ec3c217cc65e",
+  "notes": "新增「中文界面」标记与筛选：212 款确认界面带中文，另标出 62 款命令行工具",
   "published": "2026-12-30"
 }
