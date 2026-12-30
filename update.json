@@ -1,8 +1,8 @@
 {
-  "version": "1.9.4",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.4/OpenStore-1.9.4.exe",
-  "size": 8405474,
-  "sha256": "e9d7f34b6ed4c2adbe0b51b6472940ff4d4730622ae4bcd353dd486f62eb9d3b",
-  "notes": "侧边栏按功能重新分类（新增浏览器、驱动工具，保留 AI 工具）；只收录中文界面软件；修复播放器切歌卡顿；精简体积",
+  "version": "1.9.5",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.5/OpenStore-1.9.5.exe",
+  "size": 8406755,
+  "sha256": "3665ebcd7cdb0c52b5b99c237fc07e9d662777aaca0a6d41b7c75e91641199f8",
+  "notes": "码率标签改为如实显示；修复 320k 高音质通道",
   "published": "2026-12-30"
 }
