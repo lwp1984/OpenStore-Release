@@ -1,8 +1,8 @@
 {
-  "version": "1.9.3",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.3/OpenStore-1.9.3.exe",
-  "size": 8742639,
-  "sha256": "5c50286c08b87d504223483f547b70dba8cfc95ac5e6cac34b28ec3c217cc65e",
-  "notes": "新增「中文界面」标记与筛选：212 款确认界面带中文，另标出 62 款命令行工具",
+  "version": "1.9.4",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.4/OpenStore-1.9.4.exe",
+  "size": 8405474,
+  "sha256": "e9d7f34b6ed4c2adbe0b51b6472940ff4d4730622ae4bcd353dd486f62eb9d3b",
+  "notes": "侧边栏按功能重新分类（新增浏览器、驱动工具，保留 AI 工具）；只收录中文界面软件；修复播放器切歌卡顿；精简体积",
   "published": "2026-12-30"
 }
