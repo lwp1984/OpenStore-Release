@@ -1,8 +1,8 @@
 {
-  "version": "1.9.0",
-  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.0/OpenStore-1.9.0.exe",
-  "size": 9113523,
-  "sha256": "cf587520b0b1b16496a7cd89cb6e6072542af441b9745980e8eed8be020a9930",
-  "notes": "1.9.0：新增落雪风格自定义音源（导入 js 音源、在线更新音源、跨平台解析 320k）；安装包体积由 13.1MB 降至 8.7MB（清理无用素材与打包依赖）",
-  "published": "2026-12-29"
+  "version": "1.9.1",
+  "url": "https://gh-proxy.com/https://github.com/lwp1984/OpenStore-Release/releases/download/v1.9.1/OpenStore-1.9.1.exe",
+  "size": 8743207,
+  "sha256": "389395ecee0b6ad35d811a6bdd4f65e130bf81d950b1eb77e91a7e2591aebfa5",
+  "notes": "1.9.1：新增鸽子下载（夸克/UC/阿里/迅雷等八网盘分享链接直链下载器，免转存、多连接、边下边播）",
+  "published": "2026-12-30"
 }
